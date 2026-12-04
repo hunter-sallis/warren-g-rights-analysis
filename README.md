@@ -1,13 +1,13 @@
-# Warren G — Vox Nova catalog review
+# Warren G — Vox Nova catalog and credits review
 
-Prepared December 4, 2026 in the Vox Nova client-guide format.
+Prepared December 4, 2026 in the YP Hoodrich / Vox Nova client-guide format.
 
-The draft includes 302 sourced ISRCs, direct Deezer recording links, MLC public-search links, and Songview title-search links. It also preserves credit sources and unresolved catalog items.
+[Open the report](https://hunter-sallis.github.io/warren-g-rights-analysis/?v=4).
 
-Registration retrieval has not been completed. Search links are not verified work matches. The page does not assert missing registrations, ownership percentages, collection shares, or actual payment.
+The draft contains 404 DSP-corroborated ISRC recording rows, 33 additional MusicBrainz-only codes, 295 individually inspected Genius pages, and a reconciliation of 489 credit/release source rows. Writer metadata was returned for 320 of the 404 DSP recordings. Codes for alternate recordings are retained separately.
 
-Revision marker: `Warren G Vox Nova catalog review rev 3`.
+The review has 129 deduplicated open acquisition items. The G Files identifiers and writer metadata, one standard Hard Way interlude, outside-credit/version matches, and the True Star production conflict remain unresolved. Source-only codes and rejected matches have their own evidence ledgers.
 
-The evidence review covers 295 individually inspected Genius candidate pages; seven lacked usable credit sections. The displayed Genius total of 339 is not reconciled to the extracted list. A label/distributor ISRC export and credit documentation are needed for the open exceptions before registry retrieval.
+Registration retrieval remains on hold at the user's instruction until credits and ISRC acquisition is complete. Search links are not verified work matches. The page asserts no missing registrations, ownership percentages, collection shares, or actual payment.
 
-Revision 3 follows the YP Hoodrich catalog layout: writer identifiers, a visible publishing timeline, and a merged recording list. The timeline shows DSP release-year cohorts and pending registration review; it does not infer gaps or publishing-deal dates.
+Revision marker: `Warren G Vox Nova catalog review rev 4`.
