@@ -6,4 +6,6 @@ The draft includes 302 sourced ISRCs, direct Deezer recording links, MLC public-
 
 Registration retrieval has not been completed. Search links are not verified work matches. The page does not assert missing registrations, ownership percentages, collection shares, or actual payment.
 
-Revision marker: `Warren G Vox Nova catalog review rev 1`.
+Revision marker: `Warren G Vox Nova catalog review rev 2`.
+
+The evidence review covers 295 individually inspected Genius candidate pages; seven lacked usable credit sections. The displayed Genius total of 339 is not reconciled to the extracted list. A label/distributor ISRC export and credit documentation are needed for the open exceptions before registry retrieval.
