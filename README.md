@@ -2,12 +2,14 @@
 
 Prepared December 4, 2026 in the YP Hoodrich / Vox Nova client-guide format.
 
-[Open the report](https://hunter-sallis.github.io/warren-g-rights-analysis/?v=4).
+[Open the report](https://hunter-sallis.github.io/warren-g-rights-analysis/?v=5).
 
-The draft contains 404 DSP-corroborated ISRC recording rows, 33 additional MusicBrainz-only codes, 295 individually inspected Genius pages, and a reconciliation of 489 credit/release source rows. Writer metadata was returned for 320 of the 404 DSP recordings. Codes for alternate recordings are retained separately.
+The draft contains 411 DSP-corroborated ISRC recording rows, 33 additional MusicBrainz-only codes, 295 individually inspected Genius pages, and 489 credit/release source rows. All 411 label-credit lookups completed; 325 returned writer metadata. Alternate recordings remain separate.
 
-The review has 129 deduplicated open acquisition items. The G Files identifiers and writer metadata, one standard Hard Way interlude, outside-credit/version matches, and the True Star production conflict remain unresolved. Source-only codes and rejected matches have their own evidence ledgers.
+The original 129-case ledger is preserved in a resolution audit: 16 credit-and-identifier cases resolved, 2 duplicate entries consolidated, 111 cases still open. Rick James (Interlude) now has ISRC USTV10400079 but individual authorship remains open. The original G Files booklet identifies THX as producer of True Star; its ISRC and individual writer credits remain unresolved.
 
-Registration retrieval remains on hold at the user's instruction until credits and ISRC acquisition is complete. Search links are not verified work matches. The page asserts no missing registrations, ownership percentages, collection shares, or actual payment.
+All 19 standard Hard Way tracks plus Whistle While You Hustle have corroborated identifiers. The G Files and outside recording/version/credit cases remain open. Public source queries do not establish that a recording lacks an assigned ISRC.
 
-Revision marker: `Warren G Vox Nova catalog review rev 4`.
+Registration retrieval remains on hold at the user's instruction until credits and ISRC acquisition is complete. Search links are not verified work matches. The page makes no missing-registration, entitlement, collection or payment conclusions.
+
+Revision marker: `Warren G Vox Nova catalog review rev 5`.
